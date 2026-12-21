@@ -1,8 +1,8 @@
 {
-  "versionCode": 52,
-  "versionName": "1.0 Beta",
-  "apk": "https://raw.githubusercontent.com/AOVmodder/nookle-release/main/Nookle-v1.0-Beta-test52.apk",
-  "sha256": "17101b1f6c83041456a9d239257766c3c04de40c50d39c31892a3558a6225f9f",
+  "versionCode": 53,
+  "versionName": "1.1 Beta",
+  "apk": "https://raw.githubusercontent.com/AOVmodder/nookle-release/main/Nookle-v1.1-Beta.apk",
+  "sha256": "0acbf955bd2d57d4d32812723e9696afeee44dff3570939e851f2b3935f033b0",
   "size": 692542,
   "notes": "新增提醒可寫簡介、交了作業自動打勾、App 公告、導覽說明框可拖動、提示不再排隊、匿名回報使用次數（可關）"
 }
