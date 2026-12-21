@@ -1,0 +1,8 @@
+{
+  "versionCode": 51,
+  "versionName": "1.0 Beta",
+  "apk": "https://raw.githubusercontent.com/AOVmodder/nookle-release/main/Nookle-v1.0-Beta.apk",
+  "sha256": "2f14355dcc7dc2a7b9c4f74623741de192d6eda721264954d8fded3c78359e5e",
+  "size": 684350,
+  "notes": "App 會自己檢查新版本、「公告」改名「課程」並多了「主頁」、作業和成績搜尋、行事曆備註、深色模式"
+}
