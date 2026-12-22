@@ -1,0 +1,27 @@
+# Nookle 1.1 Beta 讀的是這個 repo 的 notice.json。
+# 公告現在發在 nookle-app/nookle，這裡定時抄一份過來，還沒更新的同學才收得到。
+name: 同步公告
+on:
+  schedule:
+    - cron: "7,22,37,52 * * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: copy-notice
+jobs:
+  copy:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: 抄 notice.json
+        run: |
+          curl -fsS --max-time 30 -o /tmp/notice.json https://raw.githubusercontent.com/nookle-app/nookle/main/notice.json
+          # 格式不對、或編號比現在的小，就不要蓋掉
+          max='[.id, (.direct // [])[].id] | max'
+          test "$(jq "$max" /tmp/notice.json)" -ge "$(jq "$max" notice.json)"
+          cmp -s /tmp/notice.json notice.json && exit 0
+          cp /tmp/notice.json notice.json
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "同步公告" notice.json
+          git push
