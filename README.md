@@ -1,5 +1,6 @@
-# Nookle 發布
+# Nookle 發布（舊網址）
 
-- 最新版：Nookle 1.1 Beta（versionCode 53）
-- 下載：[Nookle-v1.1-Beta.apk](Nookle-v1.1-Beta.apk)
-- `version.json`：App 檢查新版本用；`version-test.json`：App 裡「測試更新」用
+Nookle 已搬到 [nookle-app/nookle](https://github.com/nookle-app/nookle)。這裡保留給還在用 1.1 Beta 以前版本的手機檢查更新用，請不要刪除或改名。
+
+- 最新版：Nookle 1.2 Beta（versionCode 62）
+- 下載：[Nookle-v1.2-Beta.apk](Nookle-v1.2-Beta.apk)
