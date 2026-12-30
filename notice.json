@@ -4,73 +4,6 @@
   "body": "",
   "direct": [
     {
-      "id": 13,
-      "title": "雙測試",
-      "body": "ㄧㄝ",
-      "to": [
-        "879A-RZX6",
-        "PC3M-34JS"
-      ]
-    },
-    {
-      "id": 14,
-      "title": "嗨",
-      "body": "最後測試",
-      "to": [
-        "PC3M-34JS",
-        "879A-RZX6"
-      ]
-    },
-    {
-      "id": 15,
-      "title": "測試",
-      "body": "ㄧㄝ",
-      "to": [
-        "WQGQ-RPNE"
-      ]
-    },
-    {
-      "id": 16,
-      "title": "偷偷傳給你",
-      "body": "發現了嗎",
-      "to": [
-        "WQGQ-RPNE"
-      ]
-    },
-    {
-      "id": 17,
-      "title": "哈哈哈哈",
-      "body": "哈哈哈哈",
-      "to": [
-        "WQGQ-RPNE",
-        "PC3M-34JS"
-      ]
-    },
-    {
-      "id": 18,
-      "title": "測試",
-      "body": "你好",
-      "to": [
-        "WQGQ-RPNE"
-      ]
-    },
-    {
-      "id": 19,
-      "title": "哈哈哈",
-      "body": "測試",
-      "to": [
-        "WQGQ-RPNE"
-      ]
-    },
-    {
-      "id": 20,
-      "title": "嗨",
-      "body": "有看到嗎",
-      "to": [
-        "C58K-XRKH"
-      ]
-    },
-    {
       "id": 21,
       "title": "唉唉",
       "body": "有嗎",
@@ -165,6 +98,71 @@
       "body": "測試",
       "to": [
         "879A-RZX6"
+      ]
+    },
+    {
+      "id": 33,
+      "title": "你好",
+      "body": "小蔡ㄅㄧ",
+      "to": [
+        "SK56-2V7V"
+      ]
+    },
+    {
+      "id": 34,
+      "title": "你好",
+      "body": "有嗎",
+      "to": [
+        "S8PQ-WAW7"
+      ]
+    },
+    {
+      "id": 35,
+      "title": "你好",
+      "body": "有嗎",
+      "to": [
+        "S8PQ-WAW7"
+      ]
+    },
+    {
+      "id": 36,
+      "title": "測試",
+      "body": "有收到嗎？",
+      "to": [
+        "5PNY-ZUE8"
+      ]
+    },
+    {
+      "id": 37,
+      "title": "測試",
+      "body": "有收到嗎",
+      "to": [
+        "5HQ3-5B5A",
+        "AXQ5-V8UE"
+      ]
+    },
+    {
+      "id": 38,
+      "title": "🎅🏻",
+      "body": "你媽",
+      "to": [
+        "R2H8-W8CH"
+      ]
+    },
+    {
+      "id": 39,
+      "title": "🎅🏻",
+      "body": "你媽",
+      "to": [
+        "R2H8-W8CH"
+      ]
+    },
+    {
+      "id": 40,
+      "title": "你好",
+      "body": "看到了嗎",
+      "to": [
+        "AXQ5-V8UE"
       ]
     }
   ]
